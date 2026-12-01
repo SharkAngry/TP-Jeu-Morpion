@@ -8,7 +8,7 @@ class InterfaceConsole {
         for (int ligne = 0; ligne < 3; ligne++){
             final cases = <String>[];
             for (int colonne = 0; colonne < 3; colonne++){
-                cases.add(_textCase(p, ligne * 3 + colonne));
+                cases.add(_textCase(P, ligne * 3 + colonne));
         }
         print(' ${cases.join(' | ')} ');
         if (ligne < 2 ) print('---------------');
@@ -19,7 +19,7 @@ class InterfaceConsole {
 
 
 String _textCase(Plateau P, int i){
-    final s = p.caseA(i);
+    final s = P.caseA(i);
     if (s == null) return '${i + 1}';
     return s.name.toUpperCase();
 }
